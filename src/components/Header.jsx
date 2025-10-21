@@ -16,8 +16,8 @@ const Header = ({ activeSection }) => {
         <header className={`header ${scrolled ? 'scrolled' : ''}`}>
             <div className="container">
                 <div className="logo">
-                    <div className="logo-icon">R</div>
-                    <span>Reyana</span>
+                    <h4 className="logo-highlight">R</h4>
+                    <span>eyana</span>
                 </div>
                 <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)}>
                     {menuOpen ? '✕' : '☰'}
